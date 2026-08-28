@@ -9,6 +9,8 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "fastapi[standard]>=0.141.1",
+    "mysqlclient>=2.2.8",
+    "sqlalchemy>=2.0.52",
 ]
 
 [project.scripts]
