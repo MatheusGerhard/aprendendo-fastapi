@@ -8,9 +8,13 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "alembic>=1.19.1",
+    "asyncmy>=0.2.14",
     "fastapi[standard]>=0.141.1",
-    "mysqlclient>=2.2.8",
-    "sqlalchemy>=2.0.52",
+    "pwdlib[argon2]>=0.3.1",
+    "pydantic-settings>=2.15.0",
+    "pyjwt>=2.13.0",
+    "sqlalchemy[asyncio]>=2.0.52",
 ]
 
 [project.scripts]
