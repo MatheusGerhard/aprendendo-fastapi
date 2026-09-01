@@ -10,6 +10,7 @@ requires-python = ">=3.13"
 dependencies = [
     "alembic>=1.19.1",
     "asyncmy>=0.2.14",
+    "cryptography>=50.0.1",
     "fastapi[standard]>=0.141.1",
     "pwdlib[argon2]>=0.3.1",
     "pydantic-settings>=2.15.0",
